@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Konfliktogenlar - Magistr daraja</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1a2530;
+            color: #fff;
+            padding: 60px 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 48px;
+            letter-spacing: 2px;
+            animation: fadeInScale 2s ease;
+        }
+
+        @keyframes fadeInScale {
+            0% {
+                opacity: 0;
+                transform: scale(0.5);
+            }
+
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        nav {
+            background: #2c3e50;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        h2 {
+            color: #1a2530;
+        }
+
+        footer {
+            background: #1a2530;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        /* Container padding mobile fix */
+        @media (max-width: 1024px) {
+            section {
+                padding: 30px 20px;
+            }
+
+            header h1 {
+                font-size: 36px;
+            }
+        }
+
+        /* Tablet */
+        @media (max-width: 768px) {
+            nav {
+                display: flex;
+                flex-direction: column;
+            }
+
+            nav a {
+                margin: 8px 0;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            .card img {
+                height: 160px;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 480px) {
+            header {
+                padding: 40px 15px;
+            }
+
+            header h1 {
+                font-size: 22px;
+            }
+
+            section {
+                padding: 20px 15px;
+            }
+
+            p,
+            li {
+                font-size: 14px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            .card-content {
+                padding: 15px;
+            }
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Konfliktogenlar</h1>
+        <p>Magistr darajasida ilmiy va kengaytirilgan tahlil</p>
+    </header>
+
+    <nav>
+        <a href="#about">Nazariya</a>
+        <a href="#types">Turlari</a>
+        <a href="#analysis">Tahlil</a>
+        <a href="#case">Case study</a>
+        <a href="#conclusion">Xulosa</a>
+    </nav>
+
+    <section id="about">
+        <h2>Konfliktogen tushunchasi va nazariy asos</h2>
+        <img class="img" src="https://picsum.photos/900/300?conflict" alt="" />
+        <p>
+            Konfliktogenlar — bu shaxslararo yoki ijtimoiy munosabatlarda nizoni
+            yuzaga keltiruvchi har qanday omil, signal yoki xatti-harakatdir.
+            Konfliktologiya fanida konfliktogenlar konfliktning boshlanish bosqichi
+            sifatida qaraladi va ular konflikt dinamikasining muhim elementi
+            hisoblanadi.
+        </p>
+        <p>
+            <b>Ilmiy yondashuv:</b> Konfliktogenlar quyidagi nazariyalar asosida
+            o‘rganiladi:
+        </p>
+        <ul>
+            <li>Kommunikatsiya nazariyasi</li>
+            <li>Ijtimoiy psixologiya</li>
+            <li>Gumanistik psixologiya (Maslow, Rogers)</li>
+            <li>Konflikt nazariyasi (Karl Marks, Lewis Coser)</li>
+        </ul>
+    </section>
+
+    <section id="types">
+        <h2>Konfliktogenlarning mazmun mohiyatiga ko‘ra shakllari</h2>
+        <div class="container">
+            <div class="card">
+                <img src="https://picsum.photos/400/200?argument" alt="" />
+                <div class="card-content">
+                    <h3>1. Verbal konfliktogenlar</h3>
+                    <p>
+                        Nutq orqali ifodalanadigan konfliktogenlar bo‘lib, ular insonlar
+                        o‘rtasidagi asosiy nizolarning sababchisi hisoblanadi.
+                    </p>
+                    <ul>
+                        <li>Haqoratli so‘zlar</li>
+                        <li>Keskin tanqid</li>
+                        <li>Kinoya va istehzo</li>
+                    </ul>
+                    <p>
+                        <b>Ta’siri:</b> Emotsional zo‘riqish va o‘zaro ishonchning
+                        pasayishi.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/400/200?gesture" alt="" />
+                <div class="card-content">
+                    <h3>2. Neverbal konfliktogenlar</h3>
+                    <p>
+                        Og‘zaki bo‘lmagan signal va xatti-harakatlar orqali yuzaga keladi.
+                    </p>
+                    <ul>
+                        <li>Mimika (yuz ifodasi)</li>
+                        <li>Imo-ishora</li>
+                        <li>Tana tili</li>
+                    </ul>
+                    <p>
+                        <b>Ta’siri:</b> Noto‘g‘ri tushunish va yashirin konfliktlarni
+                        kuchaytiradi.
+                    </p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://picsum.photos/400/200?psychology" alt="" />
+                <div class="card-content">
+                    <h3>3. Psixologik konfliktogenlar</h3>
+                    <p>Shaxsiy xususiyatlar va ichki psixologik holat bilan bog‘liq.</p>
+                    <ul>
+                        <li>Egoizm</li>
+                        <li>Agressiya</li>
+                        <li>Empatiya yetishmasligi</li>
+                    </ul>
+                    <p>
+                        <b>Ta’siri:</b> Konfliktning chuqurlashuvi va davomiyligi ortadi.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/400/200?news" alt="" />
+                <div class="card-content">
+                    <h3>4. Axborot konfliktogenlari</h3>
+                    <p>
+                        Axborot noto‘g‘ri uzatilishi yoki manipulyatsiya natijasida yuzaga
+                        keladi.
+                    </p>
+                    <ul>
+                        <li>Fake news</li>
+                        <li>Noto‘g‘ri interpretatsiya</li>
+                        <li>Yashirilgan ma’lumot</li>
+                    </ul>
+                    <p><b>Ta’siri:</b> Ishonchsizlik va ijtimoiy keskinlik.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/400/200?society" alt="" />
+                <div class="card-content">
+                    <h3>5. Ijtimoiy konfliktogenlar</h3>
+                    <p>Jamiyat darajasidagi omillar asosida yuzaga keladi.</p>
+                    <ul>
+                        <li>Ijtimoiy tengsizlik</li>
+                        <li>Adolatsizlik</li>
+                        <li>Resurslar taqsimoti</li>
+                    </ul>
+                    <p>
+                        <b>Ta’siri:</b> Keng ko‘lamli konfliktlar va ijtimoiy beqarorlik.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="analysis">
+        <h2>Konfliktogenlarni tahlil qilish metodlari</h2>
+        <img src="https://picsum.photos/900/300?analysis" alt="" />
+        <p>
+            Konfliktogenlarni aniqlash va baholash uchun quyidagi metodlar
+            qo‘llaniladi:
+        </p>
+        <ul>
+            <li><b>SWOT tahlil</b> — kuchli va zaif tomonlarni aniqlash</li>
+            <li><b>Kontent analiz</b> — nutq va matnni tahlil qilish</li>
+            <li><b>Sotsiologik so‘rov</b> — ijtimoiy fikrni o‘rganish</li>
+            <li><b>Psixologik testlar</b> — shaxsiy xususiyatlarni aniqlash</li>
+        </ul>
+        <p>
+            Konfliktogenlar ko‘pincha kichik signallar sifatida boshlanadi, ammo
+            vaqtida boshqarilmasa katta nizoga aylanadi.
+        </p>
+    </section>
+
+    <section id="case">
+        <h2>Case Study (Amaliy misol)</h2>
+        <img src="https://picsum.photos/900/300?office-conflict" alt="" />
+        <p>
+            <b>Vaziyat:</b> Korxonada ikki xodim o‘rtasida nizoli vaziyat yuzaga
+            keldi.
+        </p>
+        <p>
+            <b>Sabab:</b> Verbal konfliktogen — noto‘g‘ri tanqid va keskin ohang.
+        </p>
+        <p><b>Jarayon:</b> Konflikt kuchayib, jamoaga salbiy ta’sir ko‘rsatdi.</p>
+        <p><b>Yechim:</b></p>
+        <ul>
+            <li>Mediatsiya</li>
+            <li>Ochiq muloqot</li>
+            <li>Empatiya rivojlantirish</li>
+        </ul>
+    </section>
+
+    <section id="conclusion">
+        <h2>Xulosa</h2>
+        <p>
+            Konfliktogenlar har qanday jamiyatda mavjud bo‘lib, ularni to‘g‘ri
+            boshqarish konfliktlarning oldini olishda muhim ahamiyatga ega. Ilmiy
+            yondashuv va tahlil metodlari orqali konfliktogenlarni aniqlash va
+            bartaraf etish mumkin.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Magistr loyiha | Konfliktologiya</p>
+    </footer>
+</body>
+
+</html>
